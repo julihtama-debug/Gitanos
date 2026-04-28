@@ -2,7 +2,7 @@
   <a-scene background="color: #1a1a2e">
 
     <a-assets>
-      <a-asset-item id="escenario" src="Museo.glb"></a-asset-item>
+      <a-asset-item id="escenario" src="museo_forma.glb"></a-asset-item>
     </a-assets>
 
     <!-- LUCES -->
